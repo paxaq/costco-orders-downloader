@@ -1,0 +1,35 @@
+{
+  "receipts": [
+    {
+      "transactionDateTime": "2025-01-02T10:00:00", "warehouseName": "EXAMPLE", "receiptType": "In-Warehouse",
+      "transactionType": "Sales", "transactionBarcode": "000000000001", "totalItemCount": 2,
+      "subTotal": 20, "taxes": 1, "total": 21,
+      "tenderArray": [{"tenderDescription": "TEST CARD", "amountTender": 21}],
+      "itemArray": [
+        {"itemNumber": "1", "itemDescription01": "SAMPLE, LARGE", "unit": 1, "amount": 12, "itemUnitPriceAmount": 12},
+        {"itemNumber": "2", "itemDescription01": "SAMPLE B", "unit": 1, "amount": 8, "itemUnitPriceAmount": 8}
+      ]
+    },
+    {
+      "transactionDateTime": "2025-01-01T10:00:00", "warehouseName": "EXAMPLE", "receiptType": "In-Warehouse",
+      "transactionType": "Refund", "transactionBarcode": "000000000002", "totalItemCount": -1,
+      "subTotal": -8, "taxes": 0, "total": -8, "tenderArray": null,
+      "itemArray": [{"itemNumber": "2", "itemDescription01": "SAMPLE B", "unit": -1, "amount": -8, "itemUnitPriceAmount": 8}]
+    }
+  ],
+  "onlineOrdersByPeriod": {
+    "sample": {
+      "totalNumberOfRecords": 2,
+      "orders": [
+        {
+          "orderPlacedDate": "2025-01-01", "orderNumber": "TEST-1", "status": "Delivered", "orderTotal": 30,
+          "orderLineItems": [{
+            "itemNumber": "3", "itemDescription": "SAMPLE C", "status": "Delivered", "shippingType": "Ground",
+            "shipment": [{"carrierName": "Example Carrier", "trackingNumber": "TRACK-1", "deliveredDate": "2025-01-03"}]
+          }]
+        },
+        {"orderPlacedDate": "2025-01-02", "orderNumber": "TEST-2", "status": "Cancelled", "orderTotal": 0, "orderLineItems": []}
+      ]
+    }
+  }
+}

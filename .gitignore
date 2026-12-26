@@ -1,0 +1,15 @@
+# Ignore everything by default so exported personal data (orders, receipts,
+# renamed copies, screenshots...) can never be committed by accident.
+# New project files must be allowed explicitly below.
+/*
+!/.gitignore
+!/.github/
+!/CONTRIBUTING.md
+!/LICENSE
+!/README.md
+!/costco-orders-downloader.js
+!/make-csv.py
+!/tests/
+
+.DS_Store
+__pycache__/
